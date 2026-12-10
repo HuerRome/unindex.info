@@ -193,6 +193,7 @@ HERO
     color: #ffffff;
 
     border-radius: 999px;
+    border-radius: 0.85rem;
     text-decoration: none;
     font-weight: 600;
     font-size: 15px;
@@ -202,16 +203,8 @@ HERO
 
 .hero-btn:hover {
     transform: translateY(-3px);
-    
-        background: linear-gradient(
-        to right,
-        #06B6D4 0%,
-        #0160FD 100%
-    );
-    background: #06B6D4;
-    background: #19d9fb;
-}
 
+}
 
 .audit-btn {
     display: inline-flex;
