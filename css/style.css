@@ -429,9 +429,7 @@ HERO
     width: auto;
     object-fit: contain;
     flex-shrink: 0;
-
     opacity: .9;
-
     transition:
         transform .3s ease,
         opacity .3s ease;
@@ -440,6 +438,18 @@ HERO
 .logos-track img:hover{
     opacity: 1;
     transform: translateY(-2px);
+}
+
+.logos-track .proton{
+    height: 18px;
+}
+
+.logos-track .google{
+    height: 25px;
+}
+
+.logos-track .microsoft{
+    height: 20px;
 }
 
 /* ==========================================
@@ -491,6 +501,18 @@ HERO
     .logos-track img{
         height: 30px;
         scroll-snap-align: center;
+    }
+
+    .logos-track .proton{
+        height: 15px;
+    }
+
+    .logos-track .google{
+        height: 18px;
+    }
+
+    .logos-track .microsoft{
+        height: 15px;
     }
 }
 

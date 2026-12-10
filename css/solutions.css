@@ -97,25 +97,16 @@ SOLUTIONS
             #162585
         );
     background: #0160fd;
-    background:
-        radial-gradient(circle at 70% 50%,
-            rgba(1, 96, 253,.7),
-            transparent 75%),
-        linear-gradient(
-            135deg,
-            #506ffb,
-            #2a79f8,
-            #0160fd
-        );
     background: #0160fd;
     border: 1px solid rgba(255,255,255,.08);
     transition: .1s ease;
+    background: #0A0A0A;
 }
 
 .featured-card:hover {
     transform: translateY(-0px);
-    border-color: rgba(87,102,255,.7);
-    box-shadow:0 15px 50px rgba(87,102,255,.18);
+    border-color: rgba(185, 185, 185, 0.7);
+    box-shadow:0 15px 50px rgba(151, 150, 150, 0.18);
 }
 
 .featured-card::before {
@@ -132,6 +123,32 @@ SOLUTIONS
     0% {transform:scale(1);}
     50% {transform:scale(1.15);}
     100% {transform:scale(1);}
+}
+
+.small-cards .first{
+    background: #0160FD;
+}
+
+.small-cards .second{
+    background: #19d9fb;
+}
+
+.small-cards .third{
+    background: #FF0F0F;
+}
+
+.small-cards .second:hover {
+    transform: translateY(-0px);
+    border-color: rgba(241, 241, 241, 0.7);
+    box-shadow:0 15px 50px rgba(25, 217, 251, 0.18);
+    background: rgb(25, 217, 251);
+}
+
+.small-cards .third:hover {
+    transform: translateY(-0px);
+    border-color: rgba(253, 105, 105, 0.7);
+    box-shadow:0 15px 50px rgba(255, 15, 15, 0.18);
+    background: rgb(255, 15, 15);
 }
 
 .featured-content {
@@ -171,7 +188,7 @@ SOLUTIONS
 .featured-right{
     min-height: 100px;
     width: 100%;
-    max-height: 250px;
+    max-height: 550px;
     background-image: url("../assets/images/capacitacion.webp");
     background-size: cover;
     background-position: center;
@@ -221,7 +238,7 @@ SOLUTIONS
 
 .solutions-card:hover {
     transform: translateY(-0px);
-    border-color: rgba(87,102,255,.7);
+    border-color: rgba(87, 227, 255, 0.7);
     box-shadow:0 15px 50px rgba(87,102,255,.18);
 }
 
