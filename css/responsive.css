@@ -1,0 +1,14 @@
+/* =========================================
+   CONTENEDOR PRINCIPAL
+   - El ancho máximo será de 1200px.
+   - En pantallas más pequeñas ocupará el 90% del ancho.
+   - margin-inline: auto lo centra horizontalmente.
+========================================= */
+
+.container{
+    width:100%;
+    max-width:1300px;
+    margin-inline:auto;
+}
+
+
